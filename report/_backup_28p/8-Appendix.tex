@@ -1,0 +1,90 @@
+\appendix
+\section{Reproducibility}
+\label{app:repro}
+
+\subsection{Environment}
+
+All experiments were executed with Python 3.11.9 on Windows. The dependency
+set is pinned in \texttt{requirements.txt}:
+
+\begin{table}[h!]
+\centering
+\caption{Pinned dependencies.}
+\begin{tabular}{ll}
+\toprule
+\textbf{Package} & \textbf{Version} \\
+\midrule
+pandas & 2.3.3 \\
+numpy & 2.2.6 \\
+scipy & 1.17.1 \\
+scikit-learn & 1.9.1 \\
+imbalanced-learn & 0.14.2 \\
+xgboost & 3.2.0 \\
+shap & 0.51.0 \\
+joblib & 1.6.0 \\
+matplotlib & 3.10.9 \\
+seaborn & 0.13.2 \\
+plotly & 7.1.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Determinism}
+
+The global random seed is fixed at \textbf{42} in \texttt{src/config.py} and
+applied to the stratified split, every estimator, \texttt{GridSearchCV} and
+\texttt{permutation\_importance}. The stratified partition is computed once and
+persisted to \texttt{artifacts/models/split\_with\_features.joblib}; all
+subsequent notebooks load this file rather than re-splitting, which guarantees
+that every reported result refers to an identical partition.
+
+\subsection{Notebook Execution Order}
+
+\begin{table}[h!]
+\centering
+\caption{Notebook pipeline. Each notebook is executed in order and reads only
+artefacts produced by its predecessors.}
+\begin{tabular}{p{4.6cm}p{4.6cm}p{4.2cm}}
+\toprule
+\textbf{Notebook} & \textbf{Purpose} & \textbf{Runtime} \\
+\midrule
+\texttt{00\_setup\_and\_split.ipynb} & Load, clean, stratified split, feature engineering & $<$ 1 min \\
+\texttt{01\_preprocessing.ipynb} & Scaler and feature-set ablation & $\sim$ 10 min \\
+\texttt{02\_imbalance\_benchmark.ipynb} & 27-configuration benchmark & $\sim$ 73 min \\
+\texttt{03\_model\_training.ipynb} & Final model selection and training & $\sim$ 48 min \\
+\texttt{04\_evaluation\_shap.ipynb} & Evaluation, threshold tuning, SHAP & $\sim$ 2 min \\
+\texttt{05\_cost\_analysis.ipynb} & Cost model, business questions & $<$ 1 min \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Artefacts}
+
+\begin{itemize}
+    \item \texttt{artifacts/models/split\_with\_features.joblib} --- the
+    immutable train/test partition.
+    \item \texttt{artifacts/models/final\_model.joblib} --- the deployed pipeline
+    (\texttt{preprocess $\rightarrow$ resample $\rightarrow$ classifier}).
+    \item \texttt{artifacts/models/final\_model\_metadata.joblib} --- selected
+    hyper-parameters, both operating thresholds, and validation metrics.
+    \item \texttt{artifacts/tables/} --- 32 result tables.
+    \item \texttt{artifacts/charts/} --- 30 figures.
+\end{itemize}
+
+\subsection{Common Pitfalls Encountered}
+
+Three implementation subtleties were resolved during the work and are recorded
+here because they affect reproducibility:
+
+\begin{enumerate}
+    \item \texttt{ColumnTransformer} must be given an explicit feature list with
+    \texttt{remainder="drop"}; otherwise the string \texttt{"remainder"} is
+    interpreted as a column name.
+    \item A pipeline containing a sampler must be built from
+    \texttt{imblearn.pipeline.Pipeline}, not \texttt{sklearn.pipeline.Pipeline},
+    otherwise the intermediate step fails the transformer contract.
+    \item The label arrays returned by the split retain the \emph{original} CSV
+    row indices, which are not contiguous. Positional access must use
+    \texttt{.iloc[]} rather than \texttt{[]}.
+\end{enumerate}
+

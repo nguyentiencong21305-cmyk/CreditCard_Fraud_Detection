@@ -1,0 +1,617 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated as
+% required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+\datalist[entry]{nty/global//global/global/global}
+  \entry{Breiman2001}{article}{}{}
+    \name{author}{1}{}{%
+      {{hash=BL}{%
+         family={Breiman},
+         familyi={B\bibinitperiod},
+         given={Leo},
+         giveni={L\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{BL1}
+    \strng{fullhash}{BL1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{B}
+    \field{sortinithash}{B}
+    \verb{doi}
+    \verb 10.1023/A:1010933404324
+    \endverb
+    \field{number}{1}
+    \field{pages}{5\bibrangedash 32}
+    \field{title}{Random Forests}
+    \field{volume}{45}
+    \field{journaltitle}{Machine Learning}
+    \field{year}{2001}
+  \endentry
+
+  \entry{ULB2013}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=dBUL}{%
+         prefix={de},
+         prefixi={d\bibinitperiod},
+         family={Bruxelles},
+         familyi={B\bibinitperiod},
+         given={Université\bibnamedelima Libre},
+         giveni={U\bibinitperiod\bibinitdelim L\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{BULd1}
+    \strng{fullhash}{BULd1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{B}
+    \field{sortinithash}{B}
+    \field{howpublished}{Kaggle}
+    \field{note}{\url{https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud}}
+    \field{title}{Credit Card Fraud Detection Dataset}
+    \field{year}{2013}
+  \endentry
+
+  \entry{Carcillo2018}{article}{}{}
+    \name{author}{5}{}{%
+      {{hash=CF}{%
+         family={Carcillo},
+         familyi={C\bibinitperiod},
+         given={Florent},
+         giveni={F\bibinitperiod},
+      }}%
+      {{hash=LBY}{%
+         family={Le\bibnamedelima Borgne},
+         familyi={L\bibinitperiod\bibinitdelim B\bibinitperiod},
+         given={Y{\'e}r{\'e}},
+         giveni={Y\bibinitperiod},
+      }}%
+      {{hash=CW}{%
+         family={Caelen},
+         familyi={C\bibinitperiod},
+         given={Wouter},
+         giveni={W\bibinitperiod},
+      }}%
+      {{hash=VJ}{%
+         family={Vlassis},
+         familyi={V\bibinitperiod},
+         given={Jan},
+         giveni={J\bibinitperiod},
+      }}%
+      {{hash=BG}{%
+         family={Bontempi},
+         familyi={B\bibinitperiod},
+         given={Gianluca},
+         giveni={G\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{CF+1}
+    \strng{fullhash}{CFLBYCWVJBG1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{C}
+    \field{sortinithash}{C}
+    \verb{doi}
+    \verb 10.1016/j.inffus.2017.09.005
+    \endverb
+    \field{pages}{317\bibrangedash 331}
+    \field{title}{SCARFF: a Scalable Framework for Streaming Credit Card Fraud
+  Detection with Apache Spark}
+    \field{volume}{41}
+    \field{journaltitle}{Information Fusion}
+    \field{year}{2018}
+  \endentry
+
+  \entry{Chawla2002}{article}{}{}
+    \name{author}{4}{}{%
+      {{hash=CN}{%
+         family={Chawla},
+         familyi={C\bibinitperiod},
+         given={Nitesh},
+         giveni={N\bibinitperiod},
+      }}%
+      {{hash=BK}{%
+         family={Bowyer},
+         familyi={B\bibinitperiod},
+         given={Kevin},
+         giveni={K\bibinitperiod},
+      }}%
+      {{hash=HLO}{%
+         family={Hall},
+         familyi={H\bibinitperiod},
+         given={L.\bibnamedelima O.},
+         giveni={L\bibinitperiod\bibinitdelim O\bibinitperiod},
+      }}%
+      {{hash=KWP}{%
+         family={Kegelmeyer},
+         familyi={K\bibinitperiod},
+         given={W.\bibnamedelima Philip},
+         giveni={W\bibinitperiod\bibinitdelim P\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{CN+1}
+    \strng{fullhash}{CNBKHLOKWP1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{C}
+    \field{sortinithash}{C}
+    \verb{doi}
+    \verb 10.1613/jair.953
+    \endverb
+    \field{pages}{321\bibrangedash 357}
+    \field{title}{SMOTE: Synthetic Minority Over-sampling Technique}
+    \field{volume}{16}
+    \field{journaltitle}{Journal of Artificial Intelligence Research}
+    \field{year}{2002}
+  \endentry
+
+  \entry{DalPozzolo2014}{article}{}{}
+    \name{author}{5}{}{%
+      {{hash=DPA}{%
+         family={Dal\bibnamedelima Pozzolo},
+         familyi={D\bibinitperiod\bibinitdelim P\bibinitperiod},
+         given={Andrea},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=CW}{%
+         family={Caelen},
+         familyi={C\bibinitperiod},
+         given={Wouter},
+         giveni={W\bibinitperiod},
+      }}%
+      {{hash=LBY}{%
+         family={Le\bibnamedelima Borgne},
+         familyi={L\bibinitperiod\bibinitdelim B\bibinitperiod},
+         given={Y{\'e}r{\'e}},
+         giveni={Y\bibinitperiod},
+      }}%
+      {{hash=VW}{%
+         family={Vantroyen},
+         familyi={V\bibinitperiod},
+         given={Wouter},
+         giveni={W\bibinitperiod},
+      }}%
+      {{hash=VS}{%
+         family={Verdonck},
+         familyi={V\bibinitperiod},
+         given={St{\'e}fan},
+         giveni={S\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{DPA+1}
+    \strng{fullhash}{DPACWLBYVWVS1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{D}
+    \field{sortinithash}{D}
+    \verb{doi}
+    \verb 10.1109/TKDE.2014.2322895
+    \endverb
+    \field{number}{3}
+    \field{pages}{753\bibrangedash 771}
+    \field{title}{Calibrating Probability with Undersampling for Imbalanced
+  Credit Card Fraud}
+    \field{volume}{27}
+    \field{journaltitle}{IEEE Transactions on Knowledge and Data Engineering}
+    \field{year}{2014}
+  \endentry
+
+  \entry{Davis2006}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=DJ}{%
+         family={Davis},
+         familyi={D\bibinitperiod},
+         given={Jesse},
+         giveni={J\bibinitperiod},
+      }}%
+      {{hash=GD}{%
+         family={Goadrich},
+         familyi={G\bibinitperiod},
+         given={Dan},
+         giveni={D\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{DJGD1}
+    \strng{fullhash}{DJGD1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{D}
+    \field{sortinithash}{D}
+    \verb{doi}
+    \verb 10.1145/1143844.1143874
+    \endverb
+    \field{pages}{233\bibrangedash 240}
+    \field{title}{The Relationship Between Precision-Recall and ROC Curves}
+    \field{journaltitle}{Proceedings of the 23rd International Conference on
+  Machine Learning}
+    \field{year}{2006}
+  \endentry
+
+  \entry{Fawcett2006}{article}{}{}
+    \name{author}{1}{}{%
+      {{hash=FT}{%
+         family={Fawcett},
+         familyi={F\bibinitperiod},
+         given={Tom},
+         giveni={T\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{FT1}
+    \strng{fullhash}{FT1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{F}
+    \field{sortinithash}{F}
+    \verb{doi}
+    \verb 10.1016/j.patrec.2005.10.010
+    \endverb
+    \field{number}{8}
+    \field{pages}{861\bibrangedash 874}
+    \field{title}{An Introduction to ROC Analysis}
+    \field{volume}{27}
+    \field{journaltitle}{Pattern Recognition Letters}
+    \field{year}{2006}
+  \endentry
+
+  \entry{Guo2008}{article}{}{}
+    \name{author}{6}{}{%
+      {{hash=GH}{%
+         family={Guo},
+         familyi={G\bibinitperiod},
+         given={Haixu},
+         giveni={H\bibinitperiod},
+      }}%
+      {{hash=LH}{%
+         family={Li},
+         familyi={L\bibinitperiod},
+         given={Hui},
+         giveni={H\bibinitperiod},
+      }}%
+      {{hash=FM}{%
+         family={Fang},
+         familyi={F\bibinitperiod},
+         given={Ming},
+         giveni={M\bibinitperiod},
+      }}%
+      {{hash=WY}{%
+         family={Wang},
+         familyi={W\bibinitperiod},
+         given={Yuhua},
+         giveni={Y\bibinitperiod},
+      }}%
+      {{hash=LT}{%
+         family={Liu},
+         familyi={L\bibinitperiod},
+         given={Tao},
+         giveni={T\bibinitperiod},
+      }}%
+      {{hash=YZ}{%
+         family={Yan},
+         familyi={Y\bibinitperiod},
+         given={Zhicheng},
+         giveni={Z\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{GH+1}
+    \strng{fullhash}{GHLHFMWYLTYZ1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{G}
+    \field{sortinithash}{G}
+    \verb{doi}
+    \verb 10.1109/TKDE.2008.120
+    \endverb
+    \field{number}{9}
+    \field{pages}{721\bibrangedash 783}
+    \field{title}{Learning from Imbalanced Data}
+    \field{volume}{20}
+    \field{journaltitle}{IEEE Transactions on Knowledge and Data Engineering}
+    \field{year}{2008}
+  \endentry
+
+  \entry{Jian2013}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=JJ}{%
+         family={Jian},
+         familyi={J\bibinitperiod},
+         given={Junchi},
+         giveni={J\bibinitperiod},
+      }}%
+      {{hash=BJG}{%
+         family={Bar-Joseph},
+         familyi={B\bibinithyphendelim J\bibinitperiod},
+         given={GX},
+         giveni={G\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{JJBJG1}
+    \strng{fullhash}{JJBJG1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{J}
+    \field{sortinithash}{J}
+    \verb{doi}
+    \verb 10.1145/2623330.2623485
+    \endverb
+    \field{pages}{785\bibrangedash 794}
+    \field{title}{Extreme Gradient Boosting}
+    \field{journaltitle}{Proceedings of the 24th ACM SIGKDD International
+  Conference on Knowledge Discovery and Data Mining}
+    \field{year}{2013}
+  \endentry
+
+  \entry{LealAvila2023}{article}{}{}
+    \true{moreauthor}
+    \true{morelabelname}
+    \name{author}{3}{}{%
+      {{hash=LAJ}{%
+         family={Leal-Avila},
+         familyi={L\bibinithyphendelim A\bibinitperiod},
+         given={Jorge},
+         giveni={J\bibinitperiod},
+      }}%
+      {{hash=VP}{%
+         family={Villanueva},
+         familyi={V\bibinitperiod},
+         given={Pablo},
+         giveni={P\bibinitperiod},
+      }}%
+      {{hash=SJ}{%
+         family={Sosa},
+         familyi={S\bibinitperiod},
+         given={Julio},
+         giveni={J\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{LAJVPSJ+1}
+    \strng{fullhash}{LAJVPSJ+1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{L}
+    \field{sortinithash}{L}
+    \verb{doi}
+    \verb 10.48550/arXiv.2311.03673
+    \endverb
+    \field{title}{A Comparative Study of Credit Card Fraud Detection: Random
+  Forest, XGBoost and Isolation Forest}
+    \field{journaltitle}{arXiv preprint arXiv:2311.03673}
+    \field{year}{2023}
+  \endentry
+
+  \entry{LexisNexis2024}{report}{}{}
+    \name{author}{1}{}{%
+      {{hash=L}{%
+         family={{LexisNexis Risk Solutions}},
+         familyi={L\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{L1}
+    \strng{fullhash}{L1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{L}
+    \field{sortinithash}{L}
+    \field{note}{Each USD 1 of fraud costs financial institutions USD 4.45 to
+  detect, prevent and compensate}
+    \field{title}{True Cost of Fraud 2024}
+    \list{institution}{1}{%
+      {LexisNexis}%
+    }
+    \field{year}{2024}
+  \endentry
+
+  \entry{Lundberg2017}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=LSM}{%
+         family={Lundberg},
+         familyi={L\bibinitperiod},
+         given={Scott\bibnamedelima M.},
+         giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod},
+      }}%
+      {{hash=LSI}{%
+         family={Lee},
+         familyi={L\bibinitperiod},
+         given={Su-In},
+         giveni={S\bibinithyphendelim I\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{LSMLSI1}
+    \strng{fullhash}{LSMLSI1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{L}
+    \field{sortinithash}{L}
+    \field{pages}{4765\bibrangedash 4774}
+    \field{title}{A Unified Approach to Interpreting Model Predictions}
+    \field{journaltitle}{Proceedings of the 31st Conference on Neural
+  Information Processing Systems (NIPS)}
+    \field{year}{2017}
+  \endentry
+
+  \entry{Lundberg2020}{article}{}{}
+    \name{author}{10}{}{%
+      {{hash=LSM}{%
+         family={Lundberg},
+         familyi={L\bibinitperiod},
+         given={Scott\bibnamedelima M.},
+         giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod},
+      }}%
+      {{hash=EG}{%
+         family={Erion},
+         familyi={E\bibinitperiod},
+         given={Gabriel},
+         giveni={G\bibinitperiod},
+      }}%
+      {{hash=CH}{%
+         family={Chen},
+         familyi={C\bibinitperiod},
+         given={Hugh},
+         giveni={H\bibinitperiod},
+      }}%
+      {{hash=DA}{%
+         family={DeGrave},
+         familyi={D\bibinitperiod},
+         given={Alex},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=PJM}{%
+         family={Prutkin},
+         familyi={P\bibinitperiod},
+         given={Jordan\bibnamedelima M.},
+         giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+      }}%
+      {{hash=NB}{%
+         family={Nair},
+         familyi={N\bibinitperiod},
+         given={Bala},
+         giveni={B\bibinitperiod},
+      }}%
+      {{hash=KR}{%
+         family={Katz},
+         familyi={K\bibinitperiod},
+         given={Ronit},
+         giveni={R\bibinitperiod},
+      }}%
+      {{hash=HJ}{%
+         family={Himmelfarb},
+         familyi={H\bibinitperiod},
+         given={Jonathan},
+         giveni={J\bibinitperiod},
+      }}%
+      {{hash=BN}{%
+         family={Bansal},
+         familyi={B\bibinitperiod},
+         given={Nisha},
+         giveni={N\bibinitperiod},
+      }}%
+      {{hash=LSI}{%
+         family={Lee},
+         familyi={L\bibinitperiod},
+         given={Su-In},
+         giveni={S\bibinithyphendelim I\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{LSM+1}
+    \strng{fullhash}{LSMEGCHDAPJMNBKRHJBNLSI1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{L}
+    \field{sortinithash}{L}
+    \verb{doi}
+    \verb 10.1038/s42256-019-0138-9
+    \endverb
+    \field{number}{1}
+    \field{pages}{56\bibrangedash 67}
+    \field{title}{From Local Explanations to Global Understanding with
+  Explainable AI for Trees}
+    \field{volume}{2}
+    \field{journaltitle}{Nature Machine Intelligence}
+    \field{year}{2020}
+  \endentry
+
+  \entry{Nilson2024}{report}{}{}
+    \name{author}{1}{}{%
+      {{hash=N}{%
+         family={{Nilson Report}},
+         familyi={N\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{N1}
+    \strng{fullhash}{N1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{N}
+    \field{sortinithash}{N}
+    \field{note}{Global card fraud losses of USD 27.33 billion in 2023}
+    \field{title}{The Nilson Report: Card Fraud Worldwide}
+    \list{institution}{1}{%
+      {The Nilson Report}%
+    }
+    \field{year}{2024}
+  \endentry
+
+  \entry{VanCalster2019}{article}{}{}
+    \name{author}{3}{}{%
+      {{hash=VCB}{%
+         family={Van\bibnamedelima Calster},
+         familyi={V\bibinitperiod\bibinitdelim C\bibinitperiod},
+         given={Bart},
+         giveni={B\bibinitperiod},
+      }}%
+      {{hash=WL}{%
+         family={Wynants},
+         familyi={W\bibinitperiod},
+         given={Lara},
+         giveni={L\bibinitperiod},
+      }}%
+      {{hash=SEW}{%
+         family={Steyerberg},
+         familyi={S\bibinitperiod},
+         given={Ewout\bibnamedelima W.},
+         giveni={E\bibinitperiod\bibinitdelim W\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{VCBWLSEW1}
+    \strng{fullhash}{VCBWLSEW1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{V}
+    \field{sortinithash}{V}
+    \verb{doi}
+    \verb 10.1186/s12916-019-1466-7
+    \endverb
+    \field{number}{6}
+    \field{pages}{230}
+    \field{title}{Calibration: The Achilles Heel of Predictive Analytics}
+    \field{volume}{17}
+    \field{journaltitle}{BMC Medicine}
+    \field{year}{2019}
+  \endentry
+
+  \entry{West2016}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=WD}{%
+         family={West},
+         familyi={W\bibinitperiod},
+         given={David},
+         giveni={D\bibinitperiod},
+      }}%
+      {{hash=BS}{%
+         family={Bhattacharya},
+         familyi={B\bibinitperiod},
+         given={Samir},
+         giveni={S\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{WDBS1}
+    \strng{fullhash}{WDBS1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{W}
+    \field{sortinithash}{W}
+    \verb{doi}
+    \verb 10.1186/s38159-016-0034-9
+    \endverb
+    \field{number}{3}
+    \field{pages}{1\bibrangedash 25}
+    \field{title}{Smart Statistical Methods for Fraud Detection}
+    \field{volume}{2}
+    \field{journaltitle}{Financial Innovation}
+    \field{year}{2016}
+  \endentry
+\enddatalist
+\endinput

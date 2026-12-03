@@ -1,0 +1,27 @@
+\documentclass[a4paper]{article}
+\usepackage{neu}
+\usepackage{booktabs}
+\usepackage{float}
+
+% Thêm gói trích dẫn
+\usepackage[backend=bibtex,style=numeric]{biblatex}
+\addbibresource{main.bib}
+
+\begin{document}
+
+\include{Sections/1-Title}
+\include{Sections/2-Intro}
+\include{Sections/3-Method}
+\include{Sections/4-Results}
+\include{Sections/5-Cost}
+\include{Sections/6-Discuss}
+\include{Sections/7-Conclu}
+
+\newpage
+\appendix
+\include{Sections/8-Appendix}
+
+% In danh mục tài liệu tham khảo
+\printbibliography
+
+\end{document}

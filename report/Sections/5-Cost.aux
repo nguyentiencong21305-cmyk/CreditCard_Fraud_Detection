@@ -1,0 +1,202 @@
+\relax 
+\providecommand\zref@newlabel[2]{}
+\providecommand\hyper@newdestlabel[2]{}
+\@writefile{toc}{\contentsline {section}{\numberline {5}Cost Analysis and Business Decision}{11}{section.5}\protected@file@percent }
+\newlabel{sec:cost}{{5}{11}{Cost Analysis and Business Decision}{section.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.1}Cost Model and Operating Constraints}{11}{subsection.5.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{\numberline {5.1.0.1}One cost, two actions --- a limitation we state rather than hide.}{11}{paragraph.5.1.0.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{\numberline {5.1.0.2}Normalising volumes to a daily rate.}{11}{paragraph.5.1.0.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {8}{\ignorespaces Confusion matrices at both operating thresholds on the test set, with the corresponding daily workload and analyst requirement. The test set spans 0.6 days, so daily rates are the test counts multiplied by $5/3$.}}{11}{table.caption.34}\protected@file@percent }
+\newlabel{tab:cm}{{8}{11}{Confusion matrices at both operating thresholds on the test set, with the corresponding daily workload and analyst requirement. The test set spans 0.6 days, so daily rates are the test counts multiplied by $5/3$}{table.caption.34}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2}Comparison with Rule-Based Baselines}{11}{subsection.5.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {9}{\ignorespaces Rule-based baselines versus the learned model on the test set, with daily workload expressed in analyst-equivalents (one analyst reviews 100 transactions per day).}}{11}{table.caption.35}\protected@file@percent }
+\newlabel{tab:rules}{{9}{11}{Rule-based baselines versus the learned model on the test set, with daily workload expressed in analyst-equivalents (one analyst reviews 100 transactions per day)}{table.caption.35}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3}Analyst Capacity: The Operational Constraint}{11}{subsection.5.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces Rule-based baselines versus the learned model on recall, precision and total cost. The model dominates every rule-based system on all three axes.}}{12}{figure.caption.36}\protected@file@percent }
+\newlabel{fig:rulevs}{{8}{12}{Rule-based baselines versus the learned model on recall, precision and total cost. The model dominates every rule-based system on all three axes}{figure.caption.36}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {9}{\ignorespaces Left: a single threshold traces one curve in (workload, recall) space; it cannot reach 78\% recall while staying under 100 reviews per day. Right: the two-tier architecture decouples the two decisions and reaches 81.0\% recall with only 70 reviews per day.}}{12}{figure.caption.37}\protected@file@percent }
+\newlabel{fig:capacity}{{9}{12}{Left: a single threshold traces one curve in (workload, recall) space; it cannot reach 78\% recall while staying under 100 reviews per day. Right: the two-tier architecture decouples the two decisions and reaches 81.0\% recall with only 70 reviews per day}{figure.caption.37}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {10}{\ignorespaces Analyst requirement under a single threshold. Capacity is 100 reviewed transactions per analyst per day.}}{12}{table.caption.38}\protected@file@percent }
+\newlabel{tab:cap}{{10}{12}{Analyst requirement under a single threshold. Capacity is 100 reviewed transactions per analyst per day}{table.caption.38}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {11}{\ignorespaces Detection performance restricted to transactions above various amount thresholds. The fifth column is the share of all frauds that lie in the segment; the sixth is the model's recall \emph  {within} the segment.}}{12}{table.caption.39}\protected@file@percent }
+\newlabel{tab:amt}{{11}{12}{Detection performance restricted to transactions above various amount thresholds. The fifth column is the share of all frauds that lie in the segment; the sixth is the model's recall \emph {within} the segment}{table.caption.39}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4}Score Everything: Amount-Based Filtering Is Counter-Productive}{12}{subsection.5.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.5}A Two-Tier Operating Policy}{12}{subsection.5.5}\protected@file@percent }
+\newlabel{sec:twotier}{{5.5}{12}{A Two-Tier Operating Policy}{subsection.5.5}{}}
+\@writefile{toc}{\contentsline {paragraph}{\numberline {5.5.0.1}The thresholds of this policy share the same caveat as the benchmark thresholds.}{12}{paragraph.5.5.0.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {10}{\ignorespaces Detection power and review workload by amount threshold. Detection falls steeply as the threshold rises, while the flagged volume shrinks far more slowly.}}{13}{figure.caption.40}\protected@file@percent }
+\newlabel{fig:amt}{{10}{13}{Detection power and review workload by amount threshold. Detection falls steeply as the threshold rises, while the flagged volume shrinks far more slowly}{figure.caption.40}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {12}{\ignorespaces The recommended two-tier policy. Both thresholds were selected by exhaustive search over the two-threshold space subject to the 100-per-day review capacity. The objective was to \emph  {maximise recall within the capacity constraint}, with cost and customer impact as tie-breakers; recall is reported as an outcome of that objective.}}{13}{table.caption.41}\protected@file@percent }
+\newlabel{tab:twotier}{{12}{13}{The recommended two-tier policy. Both thresholds were selected by exhaustive search over the two-threshold space subject to the 100-per-day review capacity. The objective was to \emph {maximise recall within the capacity constraint}, with cost and customer impact as tie-breakers; recall is reported as an outcome of that objective}{table.caption.41}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {13}{\ignorespaces Single-threshold versus two-tier deployment. Compared with the three single thresholds listed, the two-tier policy attains higher recall at lower cost while using well under one analyst. The comparison is not against the global cost minimum of the threshold curve (0.0905), which is cheaper still but needs 301.7 reviews per day; see the discussion below.}}{13}{table.caption.42}\protected@file@percent }
+\newlabel{tab:compare}{{13}{13}{Single-threshold versus two-tier deployment. Compared with the three single thresholds listed, the two-tier policy attains higher recall at lower cost while using well under one analyst. The comparison is not against the global cost minimum of the threshold curve (0.0905), which is cheaper still but needs 301.7 reviews per day; see the discussion below}{table.caption.42}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.6}Scalability and Latency}{13}{subsection.5.6}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {14}{\ignorespaces Inference latency and annual compute cost at four transaction volumes, assuming USD 0.05 per CPU-hour.}}{13}{table.caption.44}\protected@file@percent }
+\newlabel{tab:scale}{{14}{13}{Inference latency and annual compute cost at four transaction volumes, assuming USD 0.05 per CPU-hour}{table.caption.44}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {11}{\ignorespaces Recommended two-tier decision architecture. Auto-blocking above 0.810 consumes no analyst time; only the 0.175--0.810 band counts against the 100-review-per-day capacity, and it amounts to 70 transactions per day.}}{14}{figure.caption.43}\protected@file@percent }
+\newlabel{fig:twotier}{{11}{14}{Recommended two-tier decision architecture. Auto-blocking above 0.810 consumes no analyst time; only the 0.175--0.810 band counts against the 100-review-per-day capacity, and it amounts to 70 transactions per day}{figure.caption.43}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.7}What Each Imbalance Technique Costs}{14}{subsection.5.7}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {15}{\ignorespaces Average total cost at the 95\% precision constraint, aggregated by imbalance technique over the configurations that achieve it. Note that the \emph  {mean} and the \emph  {best} cost rank the techniques differently.}}{14}{table.caption.45}\protected@file@percent }
+\newlabel{tab:techcost}{{15}{14}{Average total cost at the 95\% precision constraint, aggregated by imbalance technique over the configurations that achieve it. Note that the \emph {mean} and the \emph {best} cost rank the techniques differently}{table.caption.45}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.8}Sensitivity to the Review-Cost Assumption}{14}{subsection.5.8}\protected@file@percent }
+\newlabel{sec:sensitivity}{{5.8}{14}{Sensitivity to the Review-Cost Assumption}{subsection.5.8}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {16}{\ignorespaces Sensitivity of the cost-minimising operating point to the assumed cost of one manual review. The threshold rises from 0.0405 to 0.4605 as the review cost increases twenty-fold. Every row is an \emph  {unconstrained} cost optimum whose review workload (193.3 to 685.0 transactions per day) exceeds the 100-review-per-day capacity of a single analyst, which is why no single threshold is deployable at any review price, whereas the two-tier policy of Section~\ref {sec:twotier} stays feasible at every price because auto-blocking consumes no analyst time.}}{14}{table.caption.46}\protected@file@percent }
+\newlabel{tab:sens}{{16}{14}{Sensitivity of the cost-minimising operating point to the assumed cost of one manual review. The threshold rises from 0.0405 to 0.4605 as the review cost increases twenty-fold. Every row is an \emph {unconstrained} cost optimum whose review workload (193.3 to 685.0 transactions per day) exceeds the 100-review-per-day capacity of a single analyst, which is why no single threshold is deployable at any review price, whereas the two-tier policy of Section~\ref {sec:twotier} stays feasible at every price because auto-blocking consumes no analyst time}{table.caption.46}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {12}{\ignorespaces Sensitivity of the operating point to the review-cost assumption. As review becomes more expensive the bank should demand higher precision and should accept lower recall; the ranking of the model against rule-based systems is unaffected.}}{15}{figure.caption.47}\protected@file@percent }
+\newlabel{fig:sens}{{12}{15}{Sensitivity of the operating point to the review-cost assumption. As review becomes more expensive the bank should demand higher precision and should accept lower recall; the ranking of the model against rule-based systems is unaffected}{figure.caption.47}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.9}Answers to the Seven Business Questions}{15}{subsection.5.9}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {17}{\ignorespaces Responses to the seven business questions posed in the project brief.}}{15}{table.caption.48}\protected@file@percent }
+\newlabel{tab:qa}{{17}{15}{Responses to the seven business questions posed in the project brief}{table.caption.48}{}}
+\@setckpt{Sections/5-Cost}{
+\setcounter{page}{16}
+\setcounter{equation}{0}
+\setcounter{enumi}{4}
+\setcounter{enumii}{0}
+\setcounter{enumiii}{0}
+\setcounter{enumiv}{0}
+\setcounter{footnote}{0}
+\setcounter{mpfootnote}{0}
+\setcounter{part}{0}
+\setcounter{section}{5}
+\setcounter{subsection}{9}
+\setcounter{subsubsection}{0}
+\setcounter{paragraph}{0}
+\setcounter{subparagraph}{0}
+\setcounter{figure}{12}
+\setcounter{table}{17}
+\setcounter{parentequation}{0}
+\setcounter{AlgoLine}{0}
+\setcounter{algocfline}{0}
+\setcounter{algocfproc}{0}
+\setcounter{algocf}{0}
+\setcounter{caption@flags}{2}
+\setcounter{continuedfloat}{0}
+\setcounter{r@tfl@t}{0}
+\setcounter{section@level}{2}
+\setcounter{Item}{7}
+\setcounter{Hfootnote}{0}
+\setcounter{bookmark@seq@number}{37}
+\setcounter{subfigure}{0}
+\setcounter{subtable}{0}
+\setcounter{theorem}{0}
+\setcounter{property}{0}
+\setcounter{proposition}{0}
+\setcounter{subsubsubsection}{0}
+\setcounter{lstnumber}{1}
+\setcounter{float@type}{8}
+\setcounter{tabx@nest}{0}
+\setcounter{listtotal}{0}
+\setcounter{listcount}{0}
+\setcounter{liststart}{0}
+\setcounter{liststop}{0}
+\setcounter{citecount}{0}
+\setcounter{citetotal}{0}
+\setcounter{multicitecount}{0}
+\setcounter{multicitetotal}{0}
+\setcounter{instcount}{25}
+\setcounter{maxnames}{3}
+\setcounter{minnames}{1}
+\setcounter{maxitems}{3}
+\setcounter{minitems}{1}
+\setcounter{citecounter}{0}
+\setcounter{maxcitecounter}{0}
+\setcounter{savedcitecounter}{0}
+\setcounter{uniquelist}{0}
+\setcounter{uniquename}{0}
+\setcounter{refsection}{0}
+\setcounter{refsegment}{0}
+\setcounter{maxextratitle}{0}
+\setcounter{maxextratitleyear}{0}
+\setcounter{maxextraname}{0}
+\setcounter{maxextradate}{0}
+\setcounter{maxextraalpha}{0}
+\setcounter{abbrvpenalty}{50}
+\setcounter{highnamepenalty}{50}
+\setcounter{lownamepenalty}{25}
+\setcounter{maxparens}{3}
+\setcounter{parenlevel}{0}
+\setcounter{blx@maxsection}{0}
+\setcounter{mincomprange}{10}
+\setcounter{maxcomprange}{100000}
+\setcounter{mincompwidth}{1}
+\setcounter{afterword}{0}
+\setcounter{savedafterword}{0}
+\setcounter{annotator}{0}
+\setcounter{savedannotator}{0}
+\setcounter{author}{0}
+\setcounter{savedauthor}{0}
+\setcounter{bookauthor}{0}
+\setcounter{savedbookauthor}{0}
+\setcounter{commentator}{0}
+\setcounter{savedcommentator}{0}
+\setcounter{editor}{0}
+\setcounter{savededitor}{0}
+\setcounter{editora}{0}
+\setcounter{savededitora}{0}
+\setcounter{editorb}{0}
+\setcounter{savededitorb}{0}
+\setcounter{editorc}{0}
+\setcounter{savededitorc}{0}
+\setcounter{foreword}{0}
+\setcounter{savedforeword}{0}
+\setcounter{holder}{0}
+\setcounter{savedholder}{0}
+\setcounter{introduction}{0}
+\setcounter{savedintroduction}{0}
+\setcounter{namea}{0}
+\setcounter{savednamea}{0}
+\setcounter{nameb}{0}
+\setcounter{savednameb}{0}
+\setcounter{namec}{0}
+\setcounter{savednamec}{0}
+\setcounter{translator}{0}
+\setcounter{savedtranslator}{0}
+\setcounter{shortauthor}{0}
+\setcounter{savedshortauthor}{0}
+\setcounter{shorteditor}{0}
+\setcounter{savedshorteditor}{0}
+\setcounter{labelname}{0}
+\setcounter{savedlabelname}{0}
+\setcounter{institution}{0}
+\setcounter{savedinstitution}{0}
+\setcounter{lista}{0}
+\setcounter{savedlista}{0}
+\setcounter{listb}{0}
+\setcounter{savedlistb}{0}
+\setcounter{listc}{0}
+\setcounter{savedlistc}{0}
+\setcounter{listd}{0}
+\setcounter{savedlistd}{0}
+\setcounter{liste}{0}
+\setcounter{savedliste}{0}
+\setcounter{listf}{0}
+\setcounter{savedlistf}{0}
+\setcounter{location}{0}
+\setcounter{savedlocation}{0}
+\setcounter{organization}{0}
+\setcounter{savedorganization}{0}
+\setcounter{origlocation}{0}
+\setcounter{savedoriglocation}{0}
+\setcounter{origpublisher}{0}
+\setcounter{savedorigpublisher}{0}
+\setcounter{publisher}{0}
+\setcounter{savedpublisher}{0}
+\setcounter{language}{0}
+\setcounter{savedlanguage}{0}
+\setcounter{origlanguage}{0}
+\setcounter{savedoriglanguage}{0}
+\setcounter{pageref}{0}
+\setcounter{savedpageref}{0}
+\setcounter{textcitecount}{0}
+\setcounter{textcitetotal}{0}
+\setcounter{textcitemaxnames}{0}
+\setcounter{biburlbigbreakpenalty}{100}
+\setcounter{biburlbreakpenalty}{200}
+\setcounter{biburlnumpenalty}{0}
+\setcounter{biburlucpenalty}{0}
+\setcounter{biburllcpenalty}{0}
+\setcounter{smartand}{1}
+\setcounter{bbx:relatedcount}{0}
+\setcounter{bbx:relatedtotal}{0}
+\setcounter{lstlisting}{0}
+}

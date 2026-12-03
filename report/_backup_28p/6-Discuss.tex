@@ -1,0 +1,106 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{Principal Findings}
+
+This project set out to determine how much fraud a bank can catch while keeping
+the harm to legitimate customers tolerable, and at what cost. The answers are
+summarised below.
+
+\paragraph*{Accuracy is the wrong yardstick, and the gap is stark.} A model that
+labels every transaction legitimate scores 99.83\% accuracy and catches no
+fraud. Our model scores 99.96\% --- a 0.13 percentage-point difference --- and
+catches 78.2\% of frauds. Any report that quotes accuracy alone would have
+concealed the entire result.
+
+\paragraph*{At 95\% precision, we can catch roughly three quarters of fraud.} The
+honest figure is \textbf{73.24\%}, derived from a threshold selected on
+out-of-fold training predictions; the test-tuned figure of 78.17\% is
+optimistic by 4.9 percentage points. We consider the leakage-free number the
+one to plan against.
+
+\paragraph*{Model capacity, not the class ratio, was the binding constraint.}
+Logistic Regression reached a precision-constrained recall of only 0.1479 on
+exactly the same resampled data where Random Forest reached 0.7817. This
+distinction reframes the standard advice: imbalance handling is necessary but
+not sufficient, and the choice of classifier family dominates.
+
+\paragraph*{Random Undersampling is actively harmful.} It costs 4.3 times more
+than SMOTE on average and collapses precision-constrained recall to 0.063.
+Despite being among the most commonly prescribed techniques, it is the worst
+choice on this dataset.
+
+\paragraph*{The default importance measure is misleading.} Random Forest's
+built-in impurity importance ranks \texttt{Amount} 21st of 35 features,
+because the heavy-tailed amount distribution inflates impurity decrease.
+Permutation importance and SHAP both rank it first or second. Had we reported
+\texttt{feature\_importances\_}, we would have omitted the most informative
+feature in the dataset.
+
+\paragraph*{The operating policy matters more than the model.} A two-tier policy
+(auto-block above 0.65, manual review between 0.095 and 0.65) beats any single
+threshold on recall, cost and analyst workload simultaneously. This is the
+clearest path from a research artefact to an operational deployment.
+
+\subsection{Limitations}
+
+\paragraph*{Only two days of data, from one region.} The dataset spans
+approximately 48 hours of European card transactions. It cannot capture
+seasonality, weekday/weekend cycles, or the drift that makes fraud patterns
+change. A temporal split would have been preferable to a random split, but two
+days cannot support one, so all temporal findings are indicative only.
+
+\paragraph*{Anonymised PCA features limit interpretability.} \texttt{V1}--\texttt{V28}
+are principal components; they cannot be given a business meaning. SHAP
+quantifies their contribution but cannot explain \emph{why}. Our most important
+feature, \texttt{Amount}, is interpretable; most of the model's power is not.
+
+\paragraph*{One cost assumption carries substantial weight.} The conclusion that
+the cost-minimising threshold is 0.1767 (recall 0.8099 at USD 154.65) holds
+only under our assumed USD 0.30 review cost. If the true cost of blocking a
+legitimate customer is higher --- churn, card replacement, reputational damage
+--- the 95\% precision constraint becomes optimal instead. We regard this as
+the most important sensitivity in the entire report, and the model is
+explicitly parameterised so a bank can re-derive the optimum for its own cost
+structure. We did not adopt the cost-minimising threshold because it would flag
+29 legitimate customers per 85{,}118 transactions, a customer-facing risk we
+judged unacceptable; this is a business judgement, not a statistical one.
+
+\paragraph*{Sample size limits statistical power.} The test set contains only 142
+frauds. A recall of 0.7817 has a 95\% confidence interval of roughly
+$[0.71, 0.84]$, so differences below a few percentage points between
+configurations should not be over-interpreted. This is also why the wider
+hyper-parameter search failed: with 331 training frauds, the search space
+itself becomes a source of overfitting.
+
+\paragraph*{Unsupervised detection was not evaluated at scale.} Isolation Forest
+was tested as a single unsupervised baseline. A hybrid pipeline that combines
+supervised scoring with unsupervised anomaly flags for analyst attention is a
+natural extension that we did not have the scope to implement.
+
+\paragraph*{No deployment validation.} Latency was measured in-process on a
+single machine; production characteristics such as throughput under concurrent
+load, model serialisation size and monitoring of prediction drift remain
+untested.
+
+\subsection{Recommendations}
+
+\begin{enumerate}
+    \item \textbf{Deploy the two-tier policy.} Auto-block above 0.65, route the
+    0.095--0.65 band to analysts, approve the remainder. It dominates the
+    single-threshold alternative on every measured dimension.
+    \item \textbf{Score every transaction.} Amount-based gating discards 90\% of
+    the fraud. The model costs under USD 2.30 per year in compute at national
+    scale, so there is no economic reason to restrict its input.
+    \item \textbf{Prefer SMOTE or class weighting; avoid Random Undersampling.}
+    The evidence on cost, recall and ranking quality is consistent across five
+    model families.
+    \item \textbf{Retain the leakage-free threshold of 0.65 for planning} and
+    monitor recall in production. The test-tuned value of 0.52 should not be
+    used for capacity or budget planning.
+    \item \textbf{Report permutation importance and SHAP, never
+    \texttt{feature\_importances\_}} on heavy-tailed features.
+    \item \textbf{Extend the dataset.} Merchant category, device fingerprint
+    and transaction-history features are the missing ingredients for the
+    low-value frauds that dominate our false negatives.
+\end{enumerate}
